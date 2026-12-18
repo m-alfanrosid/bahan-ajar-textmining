@@ -61,4 +61,4 @@ Rosid, M. A., & Findawati, Y. ([tahun]). *Buku Ajar Web dan Text Mining dengan P
 
 ## Lisensi
 
-[Ditentukan penulis, misalnya CC BY-NC-SA 4.0 untuk materi dan MIT untuk kode.]
+CC BY-NC-SA 4.0
