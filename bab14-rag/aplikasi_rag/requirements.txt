@@ -1,0 +1,12 @@
+numpy
+pandas
+pypdf
+python-docx
+beautifulsoup4
+openai
+gradio
+# opsional, untuk retriever dense/hybrid (python siapkan_indeks.py ... --dense):
+# sentence-transformers
+# opsional, untuk SUMBER_LLM=hf (butuh GPU):
+# transformers
+# accelerate
