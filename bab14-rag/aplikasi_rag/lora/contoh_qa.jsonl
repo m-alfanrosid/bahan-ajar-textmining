@@ -1,0 +1,12 @@
+{"pertanyaan": "Kapan recall lebih penting daripada precision?", "emas": "P6-S05", "jawaban": "Recall lebih penting pada deteksi keluhan atau hoaks, karena satu kasus yang lolos bisa berdampak besar. [P6-S05]"}
+{"pertanyaan": "Apa pengaruh parameter b pada BM25?", "emas": "P7-S15", "jawaban": "Parameter b menentukan seberapa keras dokumen panjang dihukum; dengan b = 0 panjang dokumen diabaikan. [P7-S15]"}
+{"pertanyaan": "Apa beda klasifikasi dengan clustering?", "emas": "P9-S04", "jawaban": "Klasifikasi adalah pembelajaran terawasi dengan label dari anotator, sedangkan clustering tak terawasi dan hanya memakai teks. [P9-S04]"}
+{"pertanyaan": "Linkage apa yang dipakai pada dendrogram delapan ulasan?", "emas": "P9-S13", "jawaban": "Dendrogram delapan ulasan memakai linkage Ward. [P9-S13]"}
+{"pertanyaan": "Apa bunyi hipotesis distribusional?", "emas": "P10-S06", "jawaban": "Kata-kata yang sering muncul di konteks serupa cenderung bermakna serupa; kita mengenal sebuah kata dari teman-temannya. [P10-S06]"}
+{"pertanyaan": "Apa kompromi antara melatih embedding sendiri dan memakai embedding pra-latih?", "emas": "P10-S12", "jawaban": "Mulai dari vektor pra-latih, lalu lanjutkan pelatihan pada korpus domain. [P10-S12]"}
+{"pertanyaan": "Apa peran query, key, dan value pada self-attention?", "emas": "P11-S06", "jawaban": "Query adalah informasi yang dicari, key informasi yang ditawarkan, dan value isi yang diberikan bila dipilih. [P11-S06]"}
+{"pertanyaan": "Berapa learning rate yang dipakai saat fine-tuning IndoBERT?", "emas": "P11-S12", "jawaban": "Learning rate yang dipakai adalah 2 × 10⁻⁵, dengan batch 16 dan tiga epoch. [P11-S12]"}
+{"pertanyaan": "Berapa dimensi vektor model paraphrase multilingual MiniLM?", "emas": "P12-S06", "jawaban": "Model paraphrase multilingual MiniLM menghasilkan vektor 384 dimensi. [P12-S06]"}
+{"pertanyaan": "LLM apa yang dibangun di atas SEA-LION untuk bahasa Indonesia?", "emas": "P13-S06", "jawaban": "Sahabat-AI dari Indosat Ooredoo Hutchison dan GoTo dibangun di atas SEA-LION. [P13-S06]"}
+{"pertanyaan": "Apa baseline sederhana untuk ringkasan ekstraktif?", "emas": "P13-S14", "jawaban": "Baseline sederhana yang kuat adalah Lead-2, yaitu dua kalimat pertama. [P13-S14]"}
+{"pertanyaan": "Apa tiga hal yang perlu diingat di akhir pertemuan enam?", "emas": "P6-S21", "jawaban": "Accuracy bisa menyesatkan pada data tidak seimbang, data uji disentuh sekali setelah cross-validation, dan analisis kesalahan serta ablasi menjelaskan mengapa model salah. [P6-S21]"}
